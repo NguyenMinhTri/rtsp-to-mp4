@@ -1,9 +1,12 @@
 {
   "regions": ["sin1"],
+  "functions": {
+    "api/gateway.js": {
+      "maxDuration": 30,
+      "includeFiles": "bin/**"
+    }
+  },
   "rewrites": [
-    { "source": "/", "destination": "/api/index" },
-    { "source": "/health", "destination": "/api/health" },
-    { "source": "/video", "destination": "/api/video" },
-    { "source": "/snapshot", "destination": "/api/snapshot" }
+    { "source": "/(.*)", "destination": "/api/gateway?__path=/$1" }
   ]
 }

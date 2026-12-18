@@ -1,10 +1,10 @@
 {
-  "name": "rtsp-to-mp4-vercel",
-  "version": "2.0.0",
+  "name": "navis-rtsp-rust-vercel",
+  "version": "3.6.0",
   "type": "module",
   "private": true,
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "ffmpeg-static": "^5.2.0"
